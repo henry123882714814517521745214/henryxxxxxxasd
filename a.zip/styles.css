@@ -1,0 +1,42 @@
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    width: 350px;
+    padding-bottom: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card-banner {
+    background: #222; /* O imagen oscura */
+    height: 100px;
+    position: relative;
+}
+
+.view-count {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: white;
+    font-size: 12px;
+}
+
+.avatar-container {
+    width: 90px;
+    height: 90px;
+    margin: -45px auto 10px; /* Sube el avatar a la mitad del banner */
+    background: white;
+    border-radius: 15px; /* Un poco cuadrado redondeado como el video */
+    overflow: hidden;
+}
+
+.view-profile-btn {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid white;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}

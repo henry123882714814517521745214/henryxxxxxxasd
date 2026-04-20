@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mzxn_xd - Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="entry-screen" onclick="startPage()">
+        <p>[Click anywhere]</p>
+    </div>
+
+    <div class="video-container">
+        <video id="bg-video" loop muted playsinline>
+            <source src="tu-video.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <main class="content">
+        <h1 id="lyric-text" class="lyrics-top">Fly me to the moon</h1>
+
+        <div class="card">
+            <div class="card-banner">
+                <span class="view-count"><i class="fa-regular fa-eye"></i> 124</span>
+            </div>
+            
+            <div class="profile-section">
+                <div class="avatar-container">
+                    <img src="avatar.png" alt="User Avatar" class="avatar-img">
+                </div>
+                
+                <h2 class="username">mzxn_xd</h2>
+                
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#"><i class="fa-brands fa-roblox"></i></a>
+                </div>
+
+                <button class="view-profile-btn">View Profile</button>
+            </div>
+        </div>
+
+        <h1 id="lyric-bottom" class="lyrics-bottom">And let me play</h1>
+    </main>
+
+    <audio id="bg-music" src="musica.mp3" loop></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
